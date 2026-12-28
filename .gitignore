@@ -1,0 +1,12 @@
+# зависимости и сборка
+node_modules/
+app/node_modules/
+app/dist/
+*.tsbuildinfo
+
+# служебное
+.ruff_cache/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db

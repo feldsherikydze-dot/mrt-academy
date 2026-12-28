@@ -1,0 +1,2031 @@
+{
+ "mrt-1.5": {
+  "url": "https://mrt-lider.ru/krasnoyarsk/uslugi-i-ceny/price/mrt-1-5-tesla/",
+  "sections": [
+   {
+    "category": "МРТ Головы",
+    "items": [
+     {
+      "name": "Артерии головного мозга",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-arterii-golovnogo-mozga-7/"
+     },
+     {
+      "name": "Вены головного мозга",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-veny-golovnogo-mozga-7/"
+     },
+     {
+      "name": "Гипофиз",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-gipofiz-7/"
+     },
+     {
+      "name": "Глазные орбиты и зрительные нервы",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-glaznye-orbity-i-zritelnye-nervy-7/"
+     },
+     {
+      "name": "Головной мозг",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-7/"
+     },
+     {
+      "name": "Головной мозг + ангиопрограмма (артерии+вены)",
+      "price": "11 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-angioprogramma-arterii-veny-7/"
+     },
+     {
+      "name": "Головной мозг + артерии гм + шейный отдел позвоночника+ артерии шеи",
+      "price": "16 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-arterii-gm-shejnyj-otdel-pozvonochnika-arterii-shei-6/"
+     },
+     {
+      "name": "Головной мозг + артерии головного мозга + шейный отдел позвоночника",
+      "price": "12 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-arterii-golovnogo-mozga-shejnyj-otdel-pozvonochnika-6/"
+     },
+     {
+      "name": "Головной мозг + гипофиз",
+      "price": "10 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-gipofiz-6/"
+     },
+     {
+      "name": "Головной мозг + глазные орбиты",
+      "price": "10 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-glaznye-orbity-6/"
+     },
+     {
+      "name": "Головной мозг + исследование на нейроваскулярный конфликт",
+      "price": "7 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-issledovanie-na-nejrovaskuljarnyj-konflikt-7/"
+     },
+     {
+      "name": "Головной мозг + нейродегенерация /при болезни Альцгеймера/",
+      "price": "7 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-nejrodegeneracija-pri-bolezni-alcgejmera/"
+     },
+     {
+      "name": "Головной мозг + нейродегенерация /при болезни Паркинсона/",
+      "price": "7 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-nejrodegeneracija-pri-bolezni-parkinsona/"
+     },
+     {
+      "name": "Головной мозг после радиохирургического лечения (Гамма-нож, Кибер-нож) без стоимости контрастирования",
+      "price": "7 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-posle-radiohirurgicheskogo-lechenija-gamma-nozh-kiber-nozh-bez-stoimosti-kontrastirovanija-2/"
+     },
+     {
+      "name": "Головной мозг + придаточные пазухи носа",
+      "price": "10 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-pridatochnye-pazuhi-nosa-6/"
+     },
+     {
+      "name": "Головной мозг (Эписиндром)-МР высокого разрешения",
+      "price": "10 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-jepisindrom-mr-vysokogo-razreshenija-7/"
+     },
+     {
+      "name": "Исследование среднего уха",
+      "price": "6 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-issledovanie-srednego-uha-4/"
+     },
+     {
+      "name": "Краниовертебральный переход",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-kraniovertebralnyj-perehod-6/"
+     },
+     {
+      "name": "Ликвородинамика ( без стоимости головного мозга)",
+      "price": "4 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-likvorodinamika-bez-stoimosti-golovnogo-mozga-3/"
+     },
+     {
+      "name": "Перфузия без стоимости головного мозга и контрастирования",
+      "price": "3 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-perfuzija-bez-stoimosti-golovnogo-mozga-i-kontrastirovanija/"
+     },
+     {
+      "name": "Придаточные пазухи носа",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-pridatochnye-pazuhi-nosa-7/"
+     },
+     {
+      "name": "Спектроскопия одной зоны ( без стоимости головного мозга)",
+      "price": "4 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-spektroskopija-odnoj-zony-bez-stoimosti-golovnogo-mozga-3/"
+     },
+     {
+      "name": "Трактография ( без стоимости головного мозга)",
+      "price": "4 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-traktografija-bez-stoimosti-golovnogo-mozga-3/"
+     },
+     {
+      "name": "ФМРТ ( функциональная МРТ ) одной зоны ( без стоимости головного мозга)",
+      "price": "4 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-fmrt-funkcionalnaja-mrt-odnoj-zony-bez-stoimosti-golovnogo-mozga-3/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Позвоночника",
+    "items": [
+     {
+      "name": "Артерии шеи",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-arterii-shei-7/"
+     },
+     {
+      "name": "Весь позвоночник (3 отдела)",
+      "price": "12 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-ves-pozvonochnik-3-otdela-7/"
+     },
+     {
+      "name": "Весь позвоночник (4 отдела)",
+      "price": "16 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-ves-pozvonochnik-4-otdela-6/"
+     },
+     {
+      "name": "Грудной отдел позвоночника",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-grudnoj-otdel-pozvonochnika-7/"
+     },
+     {
+      "name": "Крестцово-копчиковый отдел позвоночника",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-krestcovo-kopchikovyj-otdel-pozvonochnika-7/"
+     },
+     {
+      "name": "Крестцово-подвздошные суставы",
+      "price": "7 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-krestcovo-podvzdoshnye-sustavy-5/"
+     },
+     {
+      "name": "Органы средостения",
+      "price": "7 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-organy-sredostenija-4/"
+     },
+     {
+      "name": "Пояснично-крестцовый отдел позвоночника",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-pojasnichno-krestcovyj-otdel-pozvonochnika-7/"
+     },
+     {
+      "name": "Шейный отдел позвоночника",
+      "price": "6 100 ₽",
+      "skidka": "5 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-shejnyj-otdel-pozvonochnika-7/"
+     },
+     {
+      "name": "Шейный отдел позвоночника + артерии шеи",
+      "price": "10 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-shejnyj-otdel-pozvonochnika-arterii-shei-4/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Сердца",
+    "items": [
+     {
+      "name": "Сердце с оценкой функции",
+      "price": "9 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-serdca-serdce-s-ocenkoj-funkcii/"
+     },
+     {
+      "name": "Сердце с оценкой функции и отсроченным контрастированием",
+      "price": "15 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-serdca-serdce-s-ocenkoj-funkcii-i-otsrochennym-kontrastirovaniem/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Суставов",
+    "items": [
+     {
+      "name": "Височно-нижнечелюстной сустав",
+      "price": "7 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-visochno-nizhnecheljustnoj-sustav-6/"
+     },
+     {
+      "name": "Височно-нижнечелюстной сустав (промежуточный контроль)",
+      "price": "6 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-visochno-nizhnecheljustnoj-sustav-promezhutochnyj-kontrol-2/"
+     },
+     {
+      "name": "Височно-нижнечелюстной сустав (промежуточный контроль)",
+      "price": "6 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-visochno-nizhnecheljustnoj-sustav-promezhutochnyj-kontrol/"
+     },
+     {
+      "name": "Височно-нижнечелюстной сустав с капой",
+      "price": "10 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-visochno-nizhnecheljustnoj-sustav-s-kapoj-20/"
+     },
+     {
+      "name": "Височно-нижнечелюстной сустав с капой",
+      "price": "9 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-visochno-nizhnecheljustnoj-sustav-s-kapoj-6/"
+     },
+     {
+      "name": "Грудино-ключичное сочленение",
+      "price": "7 100 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-grudino-kljuchichnoe-sochlenenie-6/"
+     },
+     {
+      "name": "Кисть (с одной стороны)",
+      "price": "7 600 ₽",
+      "skidka": "7 300 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-kist-s-odnoj-storony-6/"
+     },
+     {
+      "name": "Стопа (с одной стороны)",
+      "price": "7 600 ₽",
+      "skidka": "7 300 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-stopa-s-odnoj-storony-7/"
+     },
+     {
+      "name": "Сустав (локтевой, лучезапястный, коленный, голеностопный)",
+      "price": "7 600 ₽",
+      "skidka": "7 300 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-sustav-loktevoj-luchezapjastnyj-kolennyj-golenostopnyj-5/"
+     },
+     {
+      "name": "Сустав (плечевой, тазобедренные)",
+      "price": "7 600 ₽",
+      "skidka": "7 300 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-sustav-plechevoj-tazobedrennye-5/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Живота",
+    "items": [
+     {
+      "name": "Брюшная полость ВЕРХНИЙ ЭТАЖ (печень, желчный пузырь, желчевыводящие пути, поджелудочная железа, селезенка)",
+      "price": "8 900 ₽",
+      "skidka": "8 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-brjushnaja-polost-verhnij-jetazh-pechen-zhelchnyj-puzyr-zhelchevyvodjashhie-puti-podzheludochnaja-zheleza-selezenka-7/"
+     },
+     {
+      "name": "Брюшная полость ВСЯ (печень, желчный пузырь, желчевыводящие пути, поджелудочная железа, селезенка, надпочечники, почки)",
+      "price": "9 900 ₽",
+      "skidka": "9 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-brjushnaja-polost-vsja-pechen-zhelchnyj-puzyr-zhelchevyvodjashhie-puti-podzheludochnaja-zheleza-selezenka-nadpo-7/"
+     },
+     {
+      "name": "Брюшная полость с описанием по протоколу «Decomp»",
+      "price": "11 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-zhivota-brjushnaja-polost-s-opisaniem-po-protokolu-decomp/"
+     },
+     {
+      "name": "МРТ крупных сосудов без стоимости в/в контрастирования",
+      "price": "6 600 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-zhivota-mrt-krupnyh-sosudov-bez-stoimosti-v-v-kontrastirovanija/"
+     },
+     {
+      "name": "Печень ( без стоимости контрастирования)",
+      "price": "7 900 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-zhivota-pechen-bez-stoimosti-kontrastirovanija-2/"
+     },
+     {
+      "name": "Почки + Надпочечники + МР-Урография",
+      "price": "7 900 ₽",
+      "skidka": "7 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-pochki-nadpochechniki-mr-urografija-7/"
+     },
+     {
+      "name": "Холангиопанкреатография (МРХПГ)",
+      "price": "6 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-zhivota-holangiopankreatografija-mrhpg-7/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Малого таза",
+    "items": [
+     {
+      "name": "Вены малого таза (без стоимости исследования малого таза)",
+      "price": "6 900 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-veny-malogo-taza-bez-stoimosti-issledovanija-malogo-taza-2/"
+     },
+     {
+      "name": "Дефекография без стоимости в/в контрастирования",
+      "price": "8 900 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-defekografija-bez-stoimosti-v-v-kontrastirovanija/"
+     },
+     {
+      "name": "Женский малый таз",
+      "price": "7 900 ₽",
+      "skidka": "7 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-zhenskij-malyj-taz-7/"
+     },
+     {
+      "name": "Малый таз при наружном эндометриозе ( без стоимости глюкогона)",
+      "price": "8 900 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-malyj-taz-pri-naruzhnom-jendometrioze-bez-stoimosti-gljukogona/"
+     },
+     {
+      "name": "Мужской малый таз по стандарту PI-RADS",
+      "price": "7 900 ₽",
+      "skidka": "7 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-muzhskoj-malyj-taz-po-standartu-pi-rads-3/"
+     },
+     {
+      "name": "Органы мошонки",
+      "price": "7 900 ₽",
+      "skidka": "7 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-organy-moshonki-5/"
+     },
+     {
+      "name": "Простата по стандарту PI-RADS, без стоимости в/в контрастирования",
+      "price": "7 900 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-prostata-po-standartu-pi-rads-bez-stoimosti-v-v-kontrastirovanija/"
+     },
+     {
+      "name": "Энтерография (тонкая кишка) без стоимости в/в контрастирования",
+      "price": "10 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-jenterografija-tonkaja-kishka-bez-stoimosti-v-v-kontrastirovanija/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Всего тела",
+    "items": [
+     {
+      "name": "МРТ всего тела (комплексное обследование)",
+      "price": "41 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-vsego-tela-mrt-vsego-tela-kompleksnoe-obsledovanie-6/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Молочных желез",
+    "items": [
+     {
+      "name": "Молочные железы",
+      "price": "9 100 ₽",
+      "skidka": "8 800 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-molochnyh-zhelez-molochnye-zhelezy/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Мягких тканей",
+    "items": [
+     {
+      "name": "Мягкие ткани",
+      "price": "7 600 ₽",
+      "skidka": "7 300 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-mjagkih-tkanej-mjagkie-tkani-7/"
+     },
+     {
+      "name": "Мягкие ткани перианальной области без стоимости в/в контрастирования",
+      "price": "7 900 ₽",
+      "skidka": "7 600 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-mjagkih-tkanej-mjagkie-tkani-perianalnoj-oblasti-bez-stoimosti-v-v-kontrastirovanija/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Онкопоиск",
+    "items": [
+     {
+      "name": "Онкопоиск",
+      "price": "8 600 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-onkopoisk-onkopoisk-5/"
+     }
+    ]
+   },
+   {
+    "category": "Комплексные программы МРТ 1.5 Т",
+    "items": [
+     {
+      "name": "Выявление органических причин повышенного артериального давления",
+      "price": "29 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-vyjavlenie-organicheskih-prichin-povyshennogo-arterialnogo-davlenija-5/"
+     },
+     {
+      "name": "Выявление причин головной боли",
+      "price": "27 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-vyjavlenie-prichin-golovnoj-boli-5/"
+     },
+     {
+      "name": "Выявление причин потери зрения",
+      "price": "27 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-vyjavlenie-prichin-poteri-zrenija-5/"
+     },
+     {
+      "name": "Здоровая поясница",
+      "price": "17 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-zdorovaja-pojasnica-5/"
+     },
+     {
+      "name": "Комплексное обследование при болях в верхней конечности",
+      "price": "12 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-kompleksnoe-obsledovanie-pri-boljah-v-verhnej-konechnosti-5/"
+     },
+     {
+      "name": "Комплексное обследование при болях в нижних конечностях (1 вариант)",
+      "price": "12 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-kompleksnoe-obsledovanie-pri-boljah-v-nizhnih-konechnostjah-1-variant-5/"
+     },
+     {
+      "name": "Комплексное обследование при болях в нижних конечностях ( 2 вариант)",
+      "price": "12 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-kompleksnoe-obsledovanie-pri-boljah-v-nizhnih-konechnostjah-2-variant-5/"
+     },
+     {
+      "name": "МРТ Центральной Нервной Системы (ЦНС)",
+      "price": "38 400 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-mrt-centralnoj-nervnoj-sistemy-cns-5/"
+     },
+     {
+      "name": "Репродуктивный статус: (женский)",
+      "price": "24 600 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kompleksnye-programmy-mrt-1-5-t-reproduktivnyj-status-zhenskij-5/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Дополнительные услуги",
+    "items": [
+     {
+      "name": "Второе мнение главного врача",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-vtoroe-mnenie-glavnogo-vracha/"
+     },
+     {
+      "name": "Второе экспертное мнение",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-vtoroe-jekspertnoe-mnenie-7/"
+     },
+     {
+      "name": "Выдача дубликата пленки (в течение месяца от момента исследования)",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-vydacha-dublikata-plenki-v-techenie-mesjaca-ot-momenta-issledovanija-7/"
+     },
+     {
+      "name": "Глюкоген ( 1 доза)",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-gljukogen-1-doza-7/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Гадовист до 90 кг",
+      "price": "5 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-gadovist-do-90-kg/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Гадовист от 90 кг",
+      "price": "7 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-gadovist-ot-90-kg/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Кларискан до 90 кг",
+      "price": "5 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-klariskan-do-90-kg/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Кларискан от 90 кг",
+      "price": "6 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-klariskan-ot-90-kg/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Мультихэнс до 90 кг",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-multihjens-do-90-kg/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Примовист до 90 кг",
+      "price": "11 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-primovist-do-90-kg/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Примовист от 90 кг",
+      "price": "18 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-primovist-ot-90-kg/"
+     },
+     {
+      "name": "Дополнительные программы и протоколы к исследованию ( без стоимости исследования)",
+      "price": "1 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnye-programmy-i-protokoly-k-issledovaniju-bez-stoimosti-issledovanija-2/"
+     },
+     {
+      "name": "Интерпретация рентгенологом снимков в формате видеозаключения",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-interpretacija-rentgenologom-snimkov-v-formate-videozakljuchenija-7/"
+     },
+     {
+      "name": "Описание МРТ динамики по результатам другого центра",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-opisanie-mrt-dinamiki-po-rezultatam-drugogo-centra-6/"
+     },
+     {
+      "name": "Отправка выполненного исследования по электронной почте в формате DICOM",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-otpravka-vypolnennogo-issledovanija-po-jelektronnoj-pochte-v-formate-dicom-7/"
+     },
+     {
+      "name": "Расшифровка и визуализация врачом рентгенологом результатов медицинского исследования в электроном виде в формате Dicom - USB Flash",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-rasshifrovka-i-vizualizacija-vrachom-rentgenologom-rezultatov-medicinskogo-issledovanija-v-je-8/"
+     },
+     {
+      "name": "Расшифровка и визуализация врачом рентгенологом результатов медицинского исследования в электроном виде в формате Dicom - CD/DVD",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-rasshifrovka-i-vizualizacija-vrachom-rentgenologom-rezultatov-medicinskogo-issledovanija-v-je-9/"
+     }
+    ]
+   }
+  ]
+ },
+ "mrt-3.0": {
+  "url": "https://mrt-lider.ru/krasnoyarsk/uslugi-i-ceny/price/mrt-3-tesla/",
+  "sections": [
+   {
+    "category": "МРТ Головы",
+    "items": [
+     {
+      "name": "Артерии головного мозга",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-arterii-golovnogo-mozga-8/"
+     },
+     {
+      "name": "Вены головного мозга",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-veny-golovnogo-mozga-8/"
+     },
+     {
+      "name": "Гипофиз",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-gipofiz-8/"
+     },
+     {
+      "name": "Глазные орбиты и зрительные нервы",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-glaznye-orbity-i-zritelnye-nervy-8/"
+     },
+     {
+      "name": "Головной мозг",
+      "price": "7 800 ₽",
+      "skidka": "7 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-8/"
+     },
+     {
+      "name": "Головной мозг + ангиопрограмма (артерии+вены)",
+      "price": "14 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-angioprogramma-arterii-veny-8/"
+     },
+     {
+      "name": "Головной мозг + исследование на нейроваскулярный конфликт",
+      "price": "8 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-issledovanie-na-nejrovaskuljarnyj-konflikt-8/"
+     },
+     {
+      "name": "Головной мозг + нейродегенерация /при болезни Альцгеймера/",
+      "price": "8 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-nejrodegeneracija-pri-bolezni-alcgejmera-2/"
+     },
+     {
+      "name": "Головной мозг + нейродегенерация /при болезни Паркинсона/",
+      "price": "8 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-nejrodegeneracija-pri-bolezni-parkinsona-2/"
+     },
+     {
+      "name": "Головной мозг после радиохирургического лечения (Гамма-нож, Кибер-нож) без стоимости контрастирования",
+      "price": "9 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-posle-radiohirurgicheskogo-lechenija-gamma-nozh-kiber-nozh-bez-stoimosti-kontrastirovanija-3/"
+     },
+     {
+      "name": "Головной мозг + шейный отдел позвоночника + артерии шеи",
+      "price": "14 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-shejnyj-otdel-pozvonochnika-arterii-shei-2/"
+     },
+     {
+      "name": "Головной мозг (Эписиндром)-МР высокого разрешения",
+      "price": "11 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-golovnoj-mozg-jepisindrom-mr-vysokogo-razreshenija-37/"
+     },
+     {
+      "name": "Исследование внутреннего уха при подозрении на болезнь Меньера, (без стоимости в/в контрастирования)",
+      "price": "12 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-issledovanie-vnutrennego-uha-pri-podozrenii-na-bolezn-menera-bez-stoimosti-v-v-kontrastirovanija-2/"
+     },
+     {
+      "name": "Исследование среднего уха",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-issledovanie-srednego-uha-5/"
+     },
+     {
+      "name": "Комплекс при рассеянном склерозе ( головной мозг + шейный отдел позвоночника+ грудной отдел позвоночника) без стоимости контрастирования",
+      "price": "14 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-kompleks-pri-rassejannom-skleroze-golovnoj-mozg-shejnyj-otdel-pozvonochnika-grudnoj-otdel-pozvonochnika-5/"
+     },
+     {
+      "name": "Краниовертебральный переход",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-kraniovertebralnyj-perehod-7/"
+     },
+     {
+      "name": "Ликвородинамика ( без стоимости головного мозга)",
+      "price": "5 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-likvorodinamika-bez-stoimosti-golovnogo-mozga-4/"
+     },
+     {
+      "name": "Перфузия без стоимости головного мозга и контрастирования",
+      "price": "3 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-perfuzija-bez-stoimosti-golovnogo-mozga-i-kontrastirovanija-2/"
+     },
+     {
+      "name": "Придаточные пазухи носа",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-golovy-pridatochnye-pazuhi-nosa-8/"
+     },
+     {
+      "name": "Спектроскопия одной зоны ( без стоимости головного мозга)",
+      "price": "5 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-spektroskopija-odnoj-zony-bez-stoimosti-golovnogo-mozga-4/"
+     },
+     {
+      "name": "Трактография ( без стоимости головного мозга)",
+      "price": "5 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-traktografija-bez-stoimosti-golovnogo-mozga-4/"
+     },
+     {
+      "name": "ФМРТ ( функциональная МРТ ) одной зоны ( без стоимости головного мозга)",
+      "price": "5 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-golovy-fmrt-funkcionalnaja-mrt-odnoj-zony-bez-stoimosti-golovnogo-mozga-4/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Позвоночника",
+    "items": [
+     {
+      "name": "Артерии шеи",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-arterii-shei-8/"
+     },
+     {
+      "name": "Весь позвоночник ( 3 отдела)",
+      "price": "14 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-ves-pozvonochnik-3-otdela-8/"
+     },
+     {
+      "name": "Грудной отдел позвоночника",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-grudnoj-otdel-pozvonochnika-8/"
+     },
+     {
+      "name": "Крестцово-копчиковый отдел позвоночника",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-krestcovo-kopchikovyj-otdel-pozvonochnika-8/"
+     },
+     {
+      "name": "Крестцово-подвздошные суставы",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-krestcovo-podvzdoshnye-sustavy-6/"
+     },
+     {
+      "name": "Органы средостения",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-organy-sredostenija-5/"
+     },
+     {
+      "name": "Пояснично-крестцовый отдел позвоночника",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-pojasnichno-krestcovyj-otdel-pozvonochnika-8/"
+     },
+     {
+      "name": "Функциональное исследование шейного отдела позвоночника",
+      "price": "8 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-funkcionalnoe-issledovanie-shejnogo-otdela-pozvonochnika-2/"
+     },
+     {
+      "name": "Шейный отдел позвоночника",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-shejnyj-otdel-pozvonochnika-8/"
+     },
+     {
+      "name": "Шейный отдел позвоночника + артерии шеи",
+      "price": "11 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-pozvonochnika-shejnyj-otdel-pozvonochnika-arterii-shei-5/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Сердца",
+    "items": [
+     {
+      "name": "Сердце с оценкой функции",
+      "price": "12 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-serdca-serdce-s-ocenkoj-funkcii-2/"
+     },
+     {
+      "name": "Сердце с оценкой функции и отсроченным контрастированием ( без стоимости контрастирования)",
+      "price": "14 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-serdca-serdce-s-ocenkoj-funkcii-i-otsrochennym-kontrastirovaniem-bez-stoimosti-kontrastirovanija/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Суставов",
+    "items": [
+     {
+      "name": "1 отдел позвоночника + 1 сустав",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-1-otdel-pozvonochnika-1-sustav/"
+     },
+     {
+      "name": "Височно-нижнечелюстной сустав",
+      "price": "8 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-visochno-nizhnecheljustnoj-sustav-28/"
+     },
+     {
+      "name": "Грудино-ключичное сочленение",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-grudino-kljuchichnoe-sochlenenie-7/"
+     },
+     {
+      "name": "Кисть (с одной стороны)",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-kist-s-odnoj-storony-7/"
+     },
+     {
+      "name": "Крестцовое сплетение",
+      "price": "8 000 ₽",
+      "skidka": "7 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-krestcovoe-spletenie-3/"
+     },
+     {
+      "name": "Плечевое сплетение",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-plechevoe-spletenie-5/"
+     },
+     {
+      "name": "Поясничный отдел позвоночника + крестцовое сплетение",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-pojasnichnyj-otdel-pozvonochnika-krestcovoe-spletenie-3/"
+     },
+     {
+      "name": "Стопа (с одной стороны)",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-stopa-s-odnoj-storony-8/"
+     },
+     {
+      "name": "Сустав (локтевой, лучезапястный, коленный, голеностопный)",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-sustav-loktevoj-luchezapjastnyj-kolennyj-golenostopnyj-6/"
+     },
+     {
+      "name": "Сустав (плечевой, тазобедренные)",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-sustavov-sustav-plechevoj-tazobedrennye-6/"
+     },
+     {
+      "name": "Функциональное исследование сустава (коленный, лучезапястный, голеностопный)",
+      "price": "9 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-funkcionalnoe-issledovanie-sustava-kolennyj-luchezapjastnyj-golenostopnyj-2/"
+     },
+     {
+      "name": "Шейный отдел позвоночника + плечевой сустав + плечевое сплетение",
+      "price": "21 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-sustavov-shejnyj-otdel-pozvonochnika-plechevoj-sustav-plechevoe-spletenie-2/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Живота",
+    "items": [
+     {
+      "name": "Брюшная полость ВЕРХНИЙ ЭТАЖ (печень, желчный пузырь, желчевыводящие пути, поджелудочная железа, селезенка)",
+      "price": "10 000 ₽",
+      "skidka": "9 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-brjushnaja-polost-verhnij-jetazh-pechen-zhelchnyj-puzyr-zhelchevyvodjashhie-puti-podzheludochnaja-zheleza-selezenka-8/"
+     },
+     {
+      "name": "Брюшная полость ВСЯ (печень, желчный пузырь, желчевыводящие пути, поджелудочная железа, селезенка, надпочечники, почки)",
+      "price": "11 000 ₽",
+      "skidka": "10 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-brjushnaja-polost-vsja-pechen-zhelchnyj-puzyr-zhelchevyvodjashhie-puti-podzheludochnaja-zheleza-selezenka-nadpo-8/"
+     },
+     {
+      "name": "Брюшная полость с описанием по протоколу «Decomp»",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-zhivota-brjushnaja-polost-s-opisaniem-po-protokolu-decomp-2/"
+     },
+     {
+      "name": "Крупные сосуды ( без стоимости контрастирования)",
+      "price": "7 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-zhivota-krupnye-sosudy-bez-stoimosti-kontrastirovanija/"
+     },
+     {
+      "name": "Почки + Надпочечники + МР-Урография",
+      "price": "9 000 ₽",
+      "skidka": "8 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-pochki-nadpochechniki-mr-urografija-8/"
+     },
+     {
+      "name": "Холангиопанкреатография (МРХПГ)",
+      "price": "7 800 ₽",
+      "skidka": "7 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-zhivota-holangiopankreatografija-mrhpg-8/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Малого таза",
+    "items": [
+     {
+      "name": "Вены малого таза (без стоимости исследования малого таза)",
+      "price": "8 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-veny-malogo-taza-bez-stoimosti-issledovanija-malogo-taza-3/"
+     },
+     {
+      "name": "Женский малый таз",
+      "price": "9 000 ₽",
+      "skidka": "8 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-zhenskij-malyj-taz-8/"
+     },
+     {
+      "name": "Малый таз при наружном эндометриозе ( без стоимости глюкогона)",
+      "price": "10 000 ₽",
+      "skidka": "9 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-malyj-taz-pri-naruzhnom-jendometrioze-bez-stoimosti-gljukogona-2/"
+     },
+     {
+      "name": "Мужской малый таз по стандарту PI-RADS",
+      "price": "9 000 ₽",
+      "skidka": "8 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-muzhskoj-malyj-taz-po-standartu-pi-rads-4/"
+     },
+     {
+      "name": "Органы мошонки",
+      "price": "9 000 ₽",
+      "skidka": "8 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-organy-moshonki-6/"
+     },
+     {
+      "name": "Простата по стандарту PI-RADS, без контрастирования",
+      "price": "9 000 ₽",
+      "skidka": "8 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-prostata-po-standartu-pi-rads-bez-kontrastirovanija-5/"
+     },
+     {
+      "name": "Энтерография (тонкая кишка) без контрастирования",
+      "price": "10 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-malogo-taza-jenterografija-tonkaja-kishka-bez-kontrastirovanija/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Молочных желез",
+    "items": [
+     {
+      "name": "Молочные железы без стоимости контрастирования",
+      "price": "10 800 ₽",
+      "skidka": "10 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-molochnyh-zhelez-molochnye-zhelezy-bez-stoimosti-kontrastirovanija-6/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Мягких тканей",
+    "items": [
+     {
+      "name": "Мягкие ткани",
+      "price": "8 800 ₽",
+      "skidka": "8 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-mjagkih-tkanej-mjagkie-tkani-8/"
+     },
+     {
+      "name": "Мягкие ткани перианальной области без стоимости в/в контрастирования",
+      "price": "9 000 ₽",
+      "skidka": "8 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/mrt-mjagkih-tkanej-mjagkie-tkani-perianalnoj-oblasti-bez-stoimosti-v-v-kontrastirovanija-2/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Онкопоиск",
+    "items": [
+     {
+      "name": "Онкопоиск",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-onkopoisk-onkopoisk-6/"
+     }
+    ]
+   },
+   {
+    "category": "МРТ Дополнительные услуги",
+    "items": [
+     {
+      "name": "Второе мнение главного врача",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-vtoroe-mnenie-glavnogo-vracha-2/"
+     },
+     {
+      "name": "Второе экспертное мнение",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-vtoroe-jekspertnoe-mnenie-8/"
+     },
+     {
+      "name": "Выдача дубликата пленки (в течение месяца от момента исследования)",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-vydacha-dublikata-plenki-v-techenie-mesjaca-ot-momenta-issledovanija-8/"
+     },
+     {
+      "name": "Глюкоген ( 1 доза)",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-gljukogen-1-doza-8/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Гадовист до 90 кг",
+      "price": "5 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-gadovist-do-90-kg-2/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Гадовист от 90 кг",
+      "price": "7 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-gadovist-ot-90-kg-2/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Кларискан до 90 кг",
+      "price": "5 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-klariskan-do-90-kg-2/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Кларискан от 90 кг",
+      "price": "6 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-klariskan-ot-90-kg-2/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Мультихэнс до 90 кг",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-multihjens-do-90-kg-2/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Примовист до 90 кг",
+      "price": "11 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-primovist-do-90-kg-2/"
+     },
+     {
+      "name": "Дополнительное контрастирование препаратом Примовист от 90 кг",
+      "price": "18 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-preparatom-primovist-ot-90-kg-2/"
+     },
+     {
+      "name": "Дополнительные программы и протоколы к исследованию ( без стоимости исследования)",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-dopolnitelnye-programmy-i-protokoly-k-issledovaniju-bez-stoimosti-issledovanija-3/"
+     },
+     {
+      "name": "Интерпретация рентгенологом снимков в формате видеозаключения",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-interpretacija-rentgenologom-snimkov-v-formate-videozakljuchenija-8/"
+     },
+     {
+      "name": "Отправка выполненного исследования по электронной почте в формате DICOM",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-otpravka-vypolnennogo-issledovanija-po-jelektronnoj-pochte-v-formate-dicom-8/"
+     },
+     {
+      "name": "Расшифровка и визуализация врачом рентгенологом результатов медицинского исследования в электроном виде в формате Dicom - CD/DVD",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-rasshifrovka-i-vizualizacija-vrachom-rentgenologom-rezultatov-medicinskogo-issledovanija-v-je-11/"
+     },
+     {
+      "name": "Расшифровка и визуализация врачом рентгенологом результатов медицинского исследования в электроном виде в формате Dicom - USB Flash",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/mrt-dopolnitelnye-uslugi-rasshifrovka-i-vizualizacija-vrachom-rentgenologom-rezultatov-medicinskogo-issledovanija-v-je-10/"
+     }
+    ]
+   }
+  ]
+ },
+ "kt": {
+  "url": "https://mrt-lider.ru/krasnoyarsk/uslugi-i-ceny/price/kt/",
+  "sections": [
+   {
+    "category": "КТ Головы",
+    "items": [
+     {
+      "name": "КТ височной кости (пирамиды височных костей, полость среднего уха, слуховые косточки,ячейки сосцевидных отростков, улитки и полукружные канальцы)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-golovy-kt-visochnoj-kosti-piramidy-visochnyh-kostej-polost-srednego-uha-sluhovye-kostochki-jachejki-soscevidnyh-o-5/"
+     },
+     {
+      "name": "КТ головного мозга (исследование структур головного мозга, костей черепа)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-golovy-kt-golovnogo-mozga-issledovanie-struktur-golovnogo-mozga-kostej-cherepa-5/"
+     },
+     {
+      "name": "КТ лицевого черепа (кости лицевого черепа)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-golovy-kt-licevogo-cherepa-kosti-licevogo-cherepa-5/"
+     },
+     {
+      "name": "КТ орбит (глазницы, глазные яблоки, зрительные нервы, мышцы глазного яблока, ретробульбарная клетчатка, слезные железы)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-golovy-kt-orbit-glaznicy-glaznye-jabloki-zritelnye-nervy-myshcy-glaznogo-jabloka-retrobulbarnaja-kletchatka-s-5/"
+     },
+     {
+      "name": "КТ основания черепа (кости основания черепа)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-golovy-kt-osnovanija-cherepa-kosti-osnovanija-cherepa-5/"
+     },
+     {
+      "name": "КТ придаточных пазух носа в мультипланарных реконструкциях (лобные и верхнечелюстные, основная пазухи, ячейки решетчатой кости, прилежащие отделы головного мозга, полость носа, носоглотка)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-golovy-kt-pridatochnyh-pazuh-nosa-v-multiplanarnyh-rekonstrukcijah-lobnye-i-verhnecheljustnye-osnovnaja-pazuhi-jach-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Позвоночника",
+    "items": [
+     {
+      "name": "КТ грудного отдела позвоночника (грудные позвонки, межпозвонковые диски, позвоночный канал, спинномозговые отверстия, дугоотростчатые суставы, паравертебральные мягкие ткани)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-pozvonochnika-kt-grudnogo-otdela-pozvonochnika-grudnye-pozvonki-mezhpozvonkovye-diski-pozvonochnyj-kanal-spinnom-5/"
+     },
+     {
+      "name": "КТ копчика (копчик, паравертебральные мягкие ткани)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-pozvonochnika-kt-kopchika-kopchik-paravertebralnye-mjagkie-tkani-5/"
+     },
+     {
+      "name": "КТ крестцово-копчикового отдела позвоночника (крестцово-подвздошные сочленения, крестец, копчик, крылья подвздошных костей, крестцовый канал, паравертебральные мягкие ткани)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-pozvonochnika-kt-krestcovo-kopchikovogo-otdela-pozvonochnika-krestcovo-podvzdoshnye-sochlenenija-krestec-kopchik-kr-5/"
+     },
+     {
+      "name": "КТ пояснично-крестцового отдела позвоночника (поясничные позвонки, межпозвонковые диски, позвоночный канал, спинномозговые отверстия,дугоотростчатые суставы, паравертебральные мягкие ткани)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-pozvonochnika-kt-pojasnichno-krestcovogo-otdela-pozvonochnika-pojasnichnye-pozvonki-mezhpozvonkovye-diski-pozvonochny-5/"
+     },
+     {
+      "name": "КТ шейного отдела позвоночника (шейные позвонки, краниовертебральный переход, межпозвонковые диски, позвоночный канал, спинномозговые отверстия, дугоотростчатые суставы, паравертебральные мягкие ткани)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-pozvonochnika-kt-shejnogo-otdela-pozvonochnika-shejnye-pozvonki-kraniovertebralnyj-perehod-mezhpozvonkovye-diski-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Органов грудной клетки",
+    "items": [
+     {
+      "name": "КТ органов грудной клетки (грудинно-реберный каркас, легкие, средостение)",
+      "price": "5 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-organov-grudnoj-kletki-kt-organov-grudnoj-kletki-grudinno-rebernyj-karkas-legkie-sredostenie-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Суставов",
+    "items": [
+     {
+      "name": "КТ кисть, стопа",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-sustavov-kt-kist-stopa-5/"
+     },
+     {
+      "name": "КТ суставов - плечевой, локтевой, лучезапястный, тазобедренные (оба), коленный, голеностопный (кости образующие данные суставы и параартикулярные мягкие ткани)",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-sustavov-kt-sustavov-plechevoj-loktevoj-luchezapjastnyj-tazobedrennye-oba-kolennyj-golenostopnyj-kosti-ob-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Сосудов",
+    "items": [
+     {
+      "name": "КТ ангиография нижних конечностей (бифуркация брюшной аорты, общие, наружные и внутренние подвздошные артерии, бедренные, подколенные, большеберцовая и малоберцовая артерии) с контрастированием",
+      "price": "17 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-angiografija-nizhnih-konechnostej-bifurkacija-brjushnoj-aorty-obshhie-naruzhnye-i-vnutrennie-podvzdoshnye-ar-5/"
+     },
+     {
+      "name": "КТ ангиография нижних конечностей + аортография брюшного отдела аорты, с контрастированием",
+      "price": "17 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-angiografija-nizhnih-konechnostej-aortografija-brjushnogo-otdela-aorty-s-kontrastirovaniem-5/"
+     },
+     {
+      "name": "КТ ангиография сосудов головы (внутренние сонные, передние, средние и задние мозговые артерии, основная артерия, Виллизиев круг, глазничные артерии, интракраниальные сегменты позвоночных артерий, обзорно структуры головного мозга) с контрастированием",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-angiografija-sosudov-golovy-vnutrennie-sonnye-perednie-srednie-i-zadnie-mozgovye-arterii-osnovnaja-5/"
+     },
+     {
+      "name": "КТ ангиография сосудов головы и шеи, с контрастированием",
+      "price": "17 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-angiografija-sosudov-golovy-i-shei-s-kontrastirovaniem-5/"
+     },
+     {
+      "name": "КТ ангиография сосудов шеи (дуга аорты, брахиоцефальный ствол, подключичные артерии, общие сонные артерии и их бифуркация, внутренние и наружные сонные артерии, позвоночные артерии) с контрастированием",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-angiografija-sosudov-shei-duga-aorty-brahiocefalnyj-stvol-podkljuchichnye-arterii-obshhie-sonnye-arteri-5/"
+     },
+     {
+      "name": "КТ ангиопульмонография (ствол и проксимальные отделы легочной артерии), КТ портография (воротная вена, пути притока, порто – кавальные анастомозы), КТ сосудов верхних конечностей (подключичная, аксиальная, локтевая, лучевая артерия, артерии кисти), КТ ангиография одной анатомической области на гемангиому (пути притока и оттока), с контрастированием",
+      "price": "10 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-angiopulmonografija-stvol-i-proksimalnye-otdely-legochnoj-arterii-kt-portografija-vorotnaja-vena-p-5/"
+     },
+     {
+      "name": "КТ аортография брюшной аорты (брюшная аорта, подвздошные артерии, чревный ствол, селезеночная, верхняя брыжеечная, почечные артерии, нижняя брыжеечная артерия), с контрастированием",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-aortografija-brjushnoj-aorty-brjushnaja-aorta-podvzdoshnye-arterii-chrevnyj-stvol-selezenochnaja-verhnjaja-b-5/"
+     },
+     {
+      "name": "КТ аортография грудной аорты (восходящая аорта, дуга аорты, нисходящая аорта), с контрастированием",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-aortografija-grudnoj-aorty-voshodjashhaja-aorta-duga-aorty-nishodjashhaja-aorta-s-kontrastirovaniem-2/"
+     },
+     {
+      "name": "КТ системы нижней полой вены с контрастированием",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-sistemy-nizhnej-poloj-veny-s-kontrastirovaniem/"
+     },
+     {
+      "name": "КТ сосудов одной области: почечные артерии, мезентериальные сосуды, подвздошные артерии, с контрастированием",
+      "price": "10 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-kt-sosudov-odnoj-oblasti-pochechnye-arterii-mezenterialnye-sosudy-podvzdoshnye-arterii-s-kontrastirova-5/"
+     },
+     {
+      "name": "Панаортография (грудная аорта, дуга аорты, брюшная аорта с висцеральными ветвями, подвздошные артерии), с контрастированием",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-sosudov-panaortografija-grudnaja-aorta-duga-aorty-brjushnaja-aorta-s-visceralnymi-vetvjami-podvzdoshnye-arterii-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Живота",
+    "items": [
+     {
+      "name": "Брюшная полость с описанием по протоколу «Decomp»",
+      "price": "7 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-zhivota-brjushnaja-polost-s-opisaniem-po-protokolu-decomp/"
+     },
+     {
+      "name": "КТ - Энтерография",
+      "price": "10 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-zhivota-kt-jenterografija/"
+     },
+     {
+      "name": "КТ органов брюшной полости (печень, желчевыводящие пути, поджелудочная железа, селезенка, мезентериальные лимфоузлы)",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-zhivota-kt-organov-brjushnoj-polosti-pechen-zhelchevyvodjashhie-puti-podzheludochnaja-zheleza-selezenka-mezenterialnye-5/"
+     },
+     {
+      "name": "КТ органов брюшной полости и забрюшинного пространства",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-zhivota-kt-organov-brjushnoj-polosti-i-zabrjushinnogo-prostranstva-5/"
+     },
+     {
+      "name": "КТ органов забрюшинного пространства (почки, надпочечники, забрюшинная клетчатка и лимфоузлы)",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-zhivota-kt-organov-zabrjushinnogo-prostranstva-pochki-nadpochechniki-zabrjushinnaja-kletchatka-i-limfouzly-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Малого таза",
+    "items": [
+     {
+      "name": "КТ мочевых путей (ЧЛС почки, мочеточники, мочевой пузырь) с определением конкрементов",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-malogo-taza-kt-mochevyh-putej-chls-pochki-mochetochniki-mochevoj-puzyr-s-opredeleniem-konkrementov-5/"
+     },
+     {
+      "name": "КТ органов малого таза (матка и придатки, предстательная железа, мочевой пузырь, прямая кишка, лимфоузлы, кровеносные сосуды, костные структуры таза, прилежащие мягкие ткани)",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-malogo-taza-kt-organov-malogo-taza-matka-i-pridatki-predstatelnaja-zheleza-mochevoj-puzyr-prjamaja-kishka-limfo-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Костей",
+    "items": [
+     {
+      "name": "КТ костей (за единицу без контраста)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-kostej-kt-kostej-za-edinicu-bez-kontrasta-5/"
+     },
+     {
+      "name": "КТ костей таза (подвздошная, седалищная и лобковые кости, крестец, копчик, проксимальные отделы бедренных костей, тазобедренные суставы)",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-kostej-kt-kostej-taza-podvzdoshnaja-sedalishhnaja-i-lobkovye-kosti-krestec-kopchik-proksimalnye-otdely-bedrennyh-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Мягких тканей",
+    "items": [
+     {
+      "name": "КТ мягких тканей",
+      "price": "5 500 ₽",
+      "skidka": "5 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-mjagkih-tkanej-kt-mjagkih-tkanej-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Шеи",
+    "items": [
+     {
+      "name": "КТ гортани (структуры гортани: надгортанник, хрящи гортани, складки гортани, голосовые связки, трахея) с фонацией.",
+      "price": "5 000 ₽",
+      "skidka": "4 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kt-shei-kt-gortani-struktury-gortani-nadgortannik-hrjashhi-gortani-skladki-gortani-golosovye-svjazki-traheja-s-fon/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Комплексные программы",
+    "items": [
+     {
+      "name": "КТ головного мозга + пазух носа",
+      "price": "8 700 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-kompleksnye-programmy-kt-golovnogo-mozga-pazuh-nosa-5/"
+     },
+     {
+      "name": "КТ пазух носа + височных костей",
+      "price": "8 700 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-kompleksnye-programmy-kt-pazuh-nosa-visochnyh-kostej-5/"
+     },
+     {
+      "name": "Пантомография тела (шея, грудная, брюшная полости, органы малого таза и забрюшинного пространства) с контрастированием",
+      "price": "21 300 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-kompleksnye-programmy-pantomografija-tela-sheja-grudnaja-brjushnaja-polosti-organy-malogo-taza-i-zabrjushinnogo-prost-6/"
+     },
+     {
+      "name": "Пантомография тела (шея, грудная, брюшная полости, органы малого таза и забрюшинного пространства)",
+      "price": "13 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-kompleksnye-programmy-pantomografija-tela-sheja-grudnaja-brjushnaja-polosti-organy-malogo-taza-i-zabrjushinnogo-prost-5/"
+     }
+    ]
+   },
+   {
+    "category": "КТ Дополнительные услуги",
+    "items": [
+     {
+      "name": "Второе мнение",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-dopolnitelnye-uslugi-vtoroe-mnenie-5/"
+     },
+     {
+      "name": "Дополнительное контрастирование (до 100 кг)",
+      "price": "6 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-do-100-kg-5/"
+     },
+     {
+      "name": "Дополнительное контрастирование (от 100 кг)",
+      "price": "8 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-dopolnitelnye-uslugi-dopolnitelnoe-kontrastirovanie-ot-100-kg-5/"
+     },
+     {
+      "name": "Расшифровка и визуализация врачом рентгенологом результатов медицинского исследования в электроном виде в формате Dicom - USB Flash",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-dopolnitelnye-uslugi-rasshifrovka-i-vizualizacija-vrachom-rentgenologom-rezultatov-medicinskogo-issledovanija-v-jel-26/"
+     },
+     {
+      "name": "Расшифровка и визуализация врачом рентгенологом результатов медицинского исследования в электроном виде в формате Dicom - CD/DVD",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/kt-dopolnitelnye-uslugi-rasshifrovka-i-vizualizacija-vrachom-rentgenologom-rezultatov-medicinskogo-issledovanija-v-jel-27/"
+     }
+    ]
+   }
+  ]
+ },
+ "uzi": {
+  "url": "https://mrt-lider.ru/krasnoyarsk/uslugi-i-ceny/price/uzi/",
+  "sections": [
+   {
+    "category": "УЗИ Сердца",
+    "items": [
+     {
+      "name": "УЗИ сердца и магистральных сосудов",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-serdca-uzi-serdca-i-magistralnyh-sosudov/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Суставов",
+    "items": [
+     {
+      "name": "УЗИ суставов (1 пара)",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sustavov-uzi-sustavov-1-para/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Сосудов",
+    "items": [
+     {
+      "name": "УЗДГ артерий верхних конечностей ( пара)",
+      "price": "3 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-arterij-verhnih-konechnostej-para/"
+     },
+     {
+      "name": "УЗДГ артерий нижних конечностей ( пара)",
+      "price": "3 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-arterij-nizhnih-konechnostej-para/"
+     },
+     {
+      "name": "УЗДГ брюшного отдела аорты и подвздошных артерий",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-brjushnogo-otdela-aorty-i-podvzdoshnyh-arterij/"
+     },
+     {
+      "name": "УЗДГ брюшной аорты и ее висцеральных ветвей",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-brjushnoj-aorty-i-ee-visceralnyh-vetvej/"
+     },
+     {
+      "name": "УЗДГ вен верхних конечностей ( пара)",
+      "price": "3 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-ven-verhnih-konechnostej-para/"
+     },
+     {
+      "name": "УЗДГ вен нижних конечностей ( пара)",
+      "price": "3 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-ven-nizhnih-konechnostej-para/"
+     },
+     {
+      "name": "УЗДГ нижней полой вены и ее висцеральных ветвей",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-nizhnej-poloj-veny-i-ee-visceralnyh-vetvej/"
+     },
+     {
+      "name": "УЗДГ сосудов головы",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-sosudov-golovy/"
+     },
+     {
+      "name": "УЗДГ сосудов печени",
+      "price": "2 400 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-sosudov-pecheni/"
+     },
+     {
+      "name": "УЗДГ сосудов почек",
+      "price": "2 400 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-sosudov-pochek/"
+     },
+     {
+      "name": "УЗДГ сосудов шеи",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-sosudov-shei/"
+     },
+     {
+      "name": "УЗДГ сосудов шеи и головы",
+      "price": "4 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-sosudov-uzdg-sosudov-shei-i-golovy/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Живота",
+    "items": [
+     {
+      "name": "Исследование органов брюшной полости (печень, желчный пузырь, поджелудочная железа, селезенка)",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-zhivota-issledovanie-organov-brjushnoj-polosti-pechen-zhelchnyj-puzyr-podzheludochnaja-zheleza-selezenka/"
+     },
+     {
+      "name": "УЗИ органов брюшной полости и забрюшинного пространства (печень, желчный пузырь, поджелудочная железа, селезенка, почки и надпочечники)",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-zhivota-uzi-organov-brjushnoj-polosti-i-zabrjushinnogo-prostranstva-pechen-zhelchnyj-puzyr-podzheludochnaja-zheleza-s/"
+     },
+     {
+      "name": "УЗИ печени и желчного пузыря с определением его сократимости",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-zhivota-uzi-pecheni-i-zhelchnogo-puzyrja-s-opredeleniem-ego-sokratimosti/"
+     },
+     {
+      "name": "УЗИ почек и надпочечников",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-zhivota-uzi-pochek-i-nadpochechnikov/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Малого таза",
+    "items": [
+     {
+      "name": "ТРУЗИ предстательной железы",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-truzi-predstatelnoj-zhelezy/"
+     },
+     {
+      "name": "УЗИ - фолликулометрия",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-follikulometrija/"
+     },
+     {
+      "name": "УЗИ малого таза (гинекологическое)",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-malogo-taza-ginekologicheskoe/"
+     },
+     {
+      "name": "УЗИ мочевого пузыря",
+      "price": "1 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-mochevogo-puzyrja/"
+     },
+     {
+      "name": "УЗИ мочевого пузыря с определением объема остаточной мочи",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-mochevogo-puzyrja-s-opredeleniem-obema-ostatochnoj-mochi/"
+     },
+     {
+      "name": "УЗИ органов мошонки",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-organov-moshonki/"
+     },
+     {
+      "name": "УЗИ простаты (абдоминально) + мочевой пузырь +остаточная моча",
+      "price": "2 400 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-prostaty-abdominalno-mochevoj-puzyr-ostatochnaja-mocha/"
+     },
+     {
+      "name": "УЗИ шейки матки",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-malogo-taza-uzi-shejki-matki/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Молочных желез",
+    "items": [
+     {
+      "name": "УЗИ молочных желез и лимфатических узлов",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-molochnyh-zhelez-uzi-molochnyh-zhelez-i-limfaticheskih-uzlov/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Мягких тканей",
+    "items": [
+     {
+      "name": "УЗИ вилочковой железы (тимуса)",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-mjagkih-tkanej-uzi-vilochkovoj-zhelezy-timusa/"
+     },
+     {
+      "name": "УЗИ грудных желез у мужчин",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-mjagkih-tkanej-uzi-grudnyh-zhelez-u-muzhchin/"
+     },
+     {
+      "name": "УЗИ лимфатических узлов (одна область)",
+      "price": "2 800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-mjagkih-tkanej-uzi-limfaticheskih-uzlov-odna-oblast/"
+     },
+     {
+      "name": "УЗИ мягких тканей – (одна область)",
+      "price": "2 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-mjagkih-tkanej-uzi-mjagkih-tkanej-odna-oblast/"
+     }
+    ]
+   },
+   {
+    "category": "УЗИ Шеи",
+    "items": [
+     {
+      "name": "УЗИ слюнных желез (одна пара - подчелюстная, околоушная, подъязычная)",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-shei-uzi-sljunnyh-zhelez-odna-para-podcheljustnaja-okoloushnaja-podjazychnaja/"
+     },
+     {
+      "name": "УЗИ щитовидной железы, лимфатических узлов",
+      "price": "2 200 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/uzi-shei-uzi-shhitovidnoj-zhelezy-limfaticheskih-uzlov/"
+     }
+    ]
+   }
+  ]
+ },
+ "densitometriya": {
+  "url": "https://mrt-lider.ru/krasnoyarsk/uslugi-i-ceny/price/densitometrija/",
+  "sections": [
+   {
+    "category": "Денситометрия позвоночника",
+    "items": [
+     {
+      "name": "Денситометрия поясничного отдела позвоночника",
+      "price": "3 000 ₽",
+      "skidka": "2 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/densitometrija-pozvonochnika-densitometrija-pojasnichnogo-otdela-pozvonochnika-5/"
+     }
+    ]
+   },
+   {
+    "category": "Денситометрия суставов",
+    "items": [
+     {
+      "name": "Тазобедренный сустав (левый или правый)",
+      "price": "3 000 ₽",
+      "skidka": "2 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/densitometrija-sustavov-tazobedrennyj-sustav-levyj-ili-pravyj-5/"
+     }
+    ]
+   },
+   {
+    "category": "Денситометрия предплечья",
+    "items": [
+     {
+      "name": "Денситометрия дистальных отделов предплечья (левый или правый лучезапястные суставы)",
+      "price": "3 000 ₽",
+      "skidka": "2 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/densitometrija-predplechja-densitometrija-distalnyh-otdelov-predplechja-levyj-ili-pravyj-luchezapjastnye-sustavy-5/"
+     }
+    ]
+   },
+   {
+    "category": "Комплексная денситометрия",
+    "items": [
+     {
+      "name": "Денситометрия \"Totalbody\" (композиционный состав всего тела - процентное содержание жировой, тощей (мышечной и соединительной) и костной ткани.",
+      "price": "4 300 ₽",
+      "skidka": "4 000 ₽ льготная",
+      "url": "/krasnoyarsk/services/kompleksnaja-densitometrija-densitometrija-totalbody-kompozicionnyj-sostav-vsego-tela-procentnoe-soderzhanie-zhirov-4/"
+     },
+     {
+      "name": "Денситометрия всего тела педиатрическая (с 5 лет)",
+      "price": "3 000 ₽",
+      "skidka": "2 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kompleksnaja-densitometrija-densitometrija-vsego-tela-pediatricheskaja-s-5-let-4/"
+     },
+     {
+      "name": "Комплексное исследование –(исследование поясничного отдела позвоночника, шейка бедра и предплечье)",
+      "price": "3 800 ₽",
+      "skidka": "3 500 ₽ льготная",
+      "url": "/krasnoyarsk/services/kompleksnaja-densitometrija-kompleksnoe-issledovanie-issledovanie-pojasnichnogo-otdela-pozvonochnika-shejka-bedra-i-pr-5/"
+     },
+     {
+      "name": "Оценка локального остеопороза при посттравматических изменениях (при длительной иммобилизации), после протезирования суставов, последствиях воспалительных изменений в костях и при tbs поражении",
+      "price": "3 000 ₽",
+      "skidka": "2 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kompleksnaja-densitometrija-ocenka-lokalnogo-osteoporoza-pri-posttravmaticheskih-izmenenijah-pri-dlitelnoj-immobili-4/"
+     },
+     {
+      "name": "Оценка плотности костной ткани верхней и нижней челюсти перед установкой имплантов",
+      "price": "3 000 ₽",
+      "skidka": "2 700 ₽ льготная",
+      "url": "/krasnoyarsk/services/kompleksnaja-densitometrija-ocenka-plotnosti-kostnoj-tkani-verhnej-i-nizhnej-cheljusti-pered-ustanovkoj-implantov-4/"
+     },
+     {
+      "name": "Стандартное исследование – (исследование поясничного отдела позвоночникаи шейки бедра)",
+      "price": "3 500 ₽",
+      "skidka": "3 200 ₽ льготная",
+      "url": "/krasnoyarsk/services/kompleksnaja-densitometrija-standartnoe-issledovanie-issledovanie-pojasnichnogo-otdela-pozvonochnikai-shejki-bedra-5/"
+     }
+    ]
+   }
+  ]
+ },
+ "funkcionalnaya": {
+  "url": "https://mrt-lider.ru/krasnoyarsk/uslugi-i-ceny/price/funkcionalnaja-diagnostika/",
+  "sections": [
+   {
+    "category": "ПСГ",
+    "items": [
+     {
+      "name": "ПСГ (Полисомнография)",
+      "price": "19 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/psg-psg-polisomnografija/"
+     }
+    ]
+   },
+   {
+    "category": "Прием врача функциональной диагностики",
+    "items": [
+     {
+      "name": "Консультация врача функциональной диагностики, нейрофизиолога для определения плана обследования (при отсутствии направления, либо не обозначенной цели исследования)",
+      "price": "1 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/priem-vracha-funkcionalnoj-diagnostiki-konsultacija-vracha-funkcionalnoj-diagnostiki-nejrofiziologa-dlja-opredeleni/"
+     },
+     {
+      "name": "Консультация врача функциональной диагностики, нейрофизиолога по полученным результатам ЭМГ/ЭНМГ (объяснение полученных результатов)",
+      "price": "1 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/priem-vracha-funkcionalnoj-diagnostiki-konsultacija-vracha-funkcionalnoj-diagnostiki-nejrofiziologa-po-poluchennym/"
+     }
+    ]
+   },
+   {
+    "category": "Холтер",
+    "items": [
+     {
+      "name": "Суточное мониторирование артериального давления (СМАД) - снятие аппарата и расшифровка исследования",
+      "price": "2 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/holter-sutochnoe-monitorirovanie-arterialnogo-davlenija-smad-snjatie-apparata-i-rasshifrovka-issledovanija/"
+     },
+     {
+      "name": "Суточное Холтеровское мониторирование ЭКГ- ST (24 часа) - снятие аппарата и расшифровка исследования",
+      "price": "2 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/holter-sutochnoe-holterovskoe-monitorirovanie-jekg-st-24-chasa-snjatie-apparata-i-rasshifrovka-issledovanija/"
+     }
+    ]
+   },
+   {
+    "category": "ЭКГ",
+    "items": [
+     {
+      "name": "ЭКГ (Расшифровка, описание и интерпретация электрокардиографических данных с регистрацией электрокардиограммы)",
+      "price": "800 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jekg-jekg-rasshifrovka-opisanie-i-interpretacija-jelektrokardiograficheskih-dannyh-s-registraciej-jelektrokardiogrammy/"
+     }
+    ]
+   },
+   {
+    "category": "ЭМГ/ЭНМГ",
+    "items": [
+     {
+      "name": "Игольчатая ЭМГ паравертебральных мышц (2-4 мышцы), в составе комплексной ЭМГ",
+      "price": "5 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-igolchataja-jemg-paravertebralnyh-myshc-2-4-myshcy-v-sostave-kompleksnoj-jemg/"
+     },
+     {
+      "name": "ЭМГ/ЭНМГ верхних или нижних конечностей, комплексная без применения игольчатых электродов (стимуляционная)",
+      "price": "3 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jemg-jenmg-verhnih-ili-nizhnih-konechnostej-kompleksnaja-bez-primenenija-igolchatyh-jelektrodov-stimuljacionnaja/"
+     },
+     {
+      "name": "ЭМГ/ЭНМГ верхних и нижних конечностей, комплексная без применения игольчатых электродов (стимуляционная)",
+      "price": "6 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jemg-jenmg-verhnih-i-nizhnih-konechnostej-kompleksnaja-bez-primenenija-igolchatyh-jelektrodov-stimuljacionnaja/"
+     },
+     {
+      "name": "ЭМГ/ЭНМГ комплексная с применением игольчатых электродов (стимуляционная + игольчатая, либо только игольчатая), в пределах только верхних или только нижних конечностей",
+      "price": "4 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jemg-jenmg-kompleksnaja-s-primeneniem-igolchatyh-jelektrodov-stimuljacionnaja-igolchataja-libo-tolko-igolcha/"
+     },
+     {
+      "name": "ЭМГ/ЭНМГ комплексная с применением игольчатых электродов (стимуляционная + игольчатая, либо только игольчатая), верхних и нижних конечностей",
+      "price": "8 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jemg-jenmg-kompleksnaja-s-primeneniem-igolchatyh-jelektrodov-stimuljacionnaja-igolchataja-libo-tolko-igolcha-2/"
+     },
+     {
+      "name": "ЭМГ/ЭНМГ лицевого нерва (без применения игольчатых электродов)",
+      "price": "4 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jemg-jenmg-licevogo-nerva-bez-primenenija-igolchatyh-jelektrodov/"
+     },
+     {
+      "name": "ЭНМГ при болезни двигательного нейрона боковом амиатрофическом склерозе",
+      "price": "10 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-pri-bolezni-dvigatelnogo-nejrona-bokovom-amiatroficheskom-skleroze/"
+     },
+     {
+      "name": "ЭНМГ при миопатии",
+      "price": "8 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-pri-miopatii/"
+     },
+     {
+      "name": "ЭНМГ при плексопатии",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-pri-pleksopatii/"
+     },
+     {
+      "name": "ЭНМГ при полинейропатии",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-pri-polinejropatii/"
+     },
+     {
+      "name": "ЭНМГ при радукулопатии",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-pri-radukulopatii/"
+     },
+     {
+      "name": "ЭНМГ при туннельном синдроме (карпальный / кубитальный / фибулярный синдромы)",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-pri-tunnelnom-sindrome-karpalnyj-kubitalnyj-fibuljarnyj-sindromy/"
+     },
+     {
+      "name": "ЭНМГ седалищного нерва и его ветвей",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jemg-jenmg-jenmg-sedalishhnogo-nerva-i-ego-vetvej/"
+     }
+    ]
+   },
+   {
+    "category": "ЭЭГ",
+    "items": [
+     {
+      "name": "ЭЭГ дневная рутинная 30 минут",
+      "price": "3 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-dnevnaja-rutinnaja-30-minut/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом дневного сна - 1 час (ВЭЭГ дневного сна 1 час)",
+      "price": "3 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-dnevnogo-sna-1-chas-vjejeg-dnevnogo-sna-1-chas/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом дневного сна - 2 часа (ВЭЭГ дневного сна 2 часа)",
+      "price": "4 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-dnevnogo-sna-2-chasa-vjejeg-dnevnogo-sna-2-chasa/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом дневного сна - 3 часа (ВЭЭГ дневного сна 3 часа)",
+      "price": "6 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-nochnogo-sna-3-chasa-vjejeg-nochnogo-sna-3-chasa/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом дневного сна - 4 часа (ВЭЭГ дневного сна 4 часа)",
+      "price": "8 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-nochnogo-sna-4-chasa-vjejeg-nochnogo-sna-4-chasa/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом ночного сна - 3 часа (ВЭЭГ ночного сна 3 часа)",
+      "price": "8 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-nochnogo-sna-3-chasa-vjejeg-nochnogo-sna-3-chasa-3/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом ночного сна - 4 часа (ВЭЭГ ночного сна 4 часа)",
+      "price": "12 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-nochnogo-sna-4-chasa-vjejeg-nochnogo-sna-4-chasa-3/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом ночного сна - 6 часов (ВЭЭГ ночного сна 6 часов)",
+      "price": "17 500 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-nochnogo-sna-6-chasov-vjejeg-nochnogo-sna-6-chasov/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом ночного сна - от 6 до 12 часов (ВЭЭГ ночного сна от 6 до 12 часов)",
+      "price": "25 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-nochnogo-sna-ot-6-do-12-chasov-vjejeg-nochnogo-sna-ot-6-do-12-chasov/"
+     },
+     {
+      "name": "ЭЭГ с видеомониторингом суточная (ВЭЭГ суточная)",
+      "price": "45 000 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/jejeg-jejeg-s-videomonitoringom-sutochnaja-vjejeg-sutochnaja/"
+     }
+    ]
+   },
+   {
+    "category": "ФД Дополнительные услуги",
+    "items": [
+     {
+      "name": "Второе мнение ЭЭГ, ЭМГ/ЭНМГ",
+      "price": "—",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/fd-dopolnitelnye-uslugi-vtoroe-mnenie-jejeg-jemg-jenmg/"
+     },
+     {
+      "name": "Консилиум врачей при описании функциональной диагностики",
+      "price": "0 ₽",
+      "skidka": "",
+      "url": "/krasnoyarsk/services/fd-dopolnitelnye-uslugi-konsilium-vrachej-pri-opisanii-funkcionalnoj-diagnostiki/"
+     }
+    ]
+   }
+  ]
+ }
+}
